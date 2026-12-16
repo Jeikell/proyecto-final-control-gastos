@@ -1,5 +1,4 @@
-"""Sistema de control de gastos personales. Ejecutar con Python 3."""
-
+"""Sistema de control de gastos personales. Se tiene que ejecutar con Python 3."""
 
 def leer_entero(mensaje, minimo, maximo=None):
     while True:
