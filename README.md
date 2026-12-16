@@ -1,14 +1,10 @@
 # Sistema de control de gastos personales
 
-Proyecto final de Lógica y Algoritmos de Jeikell Camacho. El programa registra gastos en colones por día y categoría, calcula el saldo del periodo y permite consultar qué compras explican los totales.
+Proyecto final de Lógica y Algoritmos de Jeikell Camacho Foulkes. El programa registra gastos en colones por día y categoría, calcula el saldo del periodo y permite consultar qué compras explican los totales.
 
 ## Ejecutar el programa
 
 Con Python 3.7 o posterior, abrí una terminal en la carpeta del proyecto y ejecutá
-
-```sh
-python control_gastos.py
-```
 
 Ingresá el presupuesto, la cantidad de días y los nombres de las categorías. Para un gasto de mil quinientos colones con cincuenta céntimos, escribí `1500,50` o `1500.50`. Usá `0` si ese día no gastaste en una categoría.
 
